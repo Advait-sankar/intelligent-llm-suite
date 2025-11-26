@@ -30,20 +30,41 @@ This project is designed as an engineering showcase for building, deploying, and
 
 ---
 
-## 🔹 Project Structure
+## 🔹 Application Flow Diagram
 
-intelligent-llm-suite/
-│
-├── Chatbot.py # Main chatbot interface
-├── pages/
-│ ├── 1_File_Q&A.py # Document-based Q&A (RAG)
-│ ├── 2_Chat_with_search.py # Context-based AI chat
-│ ├── 3_Langchain_Quickstart.py # LangChain demo
-│ ├── 4_Langchain_PromptTemplate.py# Prompt engineering
-│ └── 5_Chat_with_user_feedback.py# Feedback system
-│
-├── requirements.txt
-└── README.md
+```mermaid
+flowchart TD
+
+    A[User Opens App] --> B[Chatbot.py (Main Interface)]
+
+    B --> C[Document Q&A Page]
+    B --> D[Search-Based Chat]
+    B --> E[LangChain Demo]
+    B --> F[Prompt Engineering]
+    B --> G[Feedback System]
+
+    C --> C1[Upload File]
+    C1 --> C2[Text Chunking]
+    C2 --> C3[Embeddings Generation]
+    C3 --> C4[Vector Search]
+    C4 --> C5[LLM Response]
+
+    D --> D1[User Query]
+    D1 --> D2[Search Retrieval]
+    D2 --> D3[Context Injection]
+    D3 --> D4[LLM Answer]
+
+    E --> E1[Load LLM via LangChain]
+    E1 --> E2[Prompt Chain Execution]
+    E2 --> E3[Model Output]
+
+    F --> F1[Prompt Template]
+    F1 --> F2[Variable Injection]
+    F2 --> F3[Final Prompt]
+    F3 --> F4[LLM Response]
+
+    G --> G1[User Feedback]
+    G1 --> G2[Store Feedback]
 
 ## 🔹 Application Overview
 
