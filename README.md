@@ -32,39 +32,34 @@ This project is designed as an engineering showcase for building, deploying, and
 
 ## 🔹 Application Flow Diagram
 
-```mermaid
-flowchart TD
-
-    A[User Opens App] --> B[Chatbot.py (Main Interface)]
-
-    B --> C[Document Q&A Page]
-    B --> D[Search-Based Chat]
-    B --> E[LangChain Demo]
-    B --> F[Prompt Engineering]
-    B --> G[Feedback System]
-
-    C --> C1[Upload File]
-    C1 --> C2[Text Chunking]
-    C2 --> C3[Embeddings Generation]
-    C3 --> C4[Vector Search]
-    C4 --> C5[LLM Response]
-
-    D --> D1[User Query]
-    D1 --> D2[Search Retrieval]
-    D2 --> D3[Context Injection]
-    D3 --> D4[LLM Answer]
-
-    E --> E1[Load LLM via LangChain]
-    E1 --> E2[Prompt Chain Execution]
-    E2 --> E3[Model Output]
-
-    F --> F1[Prompt Template]
-    F1 --> F2[Variable Injection]
-    F2 --> F3[Final Prompt]
-    F3 --> F4[LLM Response]
-
-    G --> G1[User Feedback]
-    G1 --> G2[Store Feedback]
+User
+  │
+  ▼
+Chatbot.py (Main App)
+  │
+  ├── Document Q&A (RAG)
+  │      → Upload File
+  │      → Chunk Text
+  │      → Embeddings
+  │      → Vector Search
+  │      → LLM Output
+  │
+  ├── Search-based Chat
+  │      → Retrieve Context
+  │      → Inject into Prompt
+  │      → LLM Answer
+  │
+  ├── LangChain Demo
+  │      → Chain Execution
+  │      → Model Output
+  │
+  ├── Prompt Engineering
+  │      → Templates & Variables
+  │      → Controlled Prompting
+  │
+  └── Feedback System
+         → User Rating
+         → Store Feedback
 
 ## 🔹 Application Overview
 
