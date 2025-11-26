@@ -4,8 +4,36 @@ import streamlit as st
 with st.sidebar:
     openai_api_key = st.text_input("OpenAI API Key", key="chatbot_api_key", type="password")
     "[Get an OpenAI API key](https://platform.openai.com/account/api-keys)"
-    "[View the source code](https://github.com/streamlit/llm-examples/blob/main/Chatbot.py)"
-    "[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/streamlit/llm-examples?quickstart=1)"
+    
+with st.sidebar:
+    st.title("🤖 Intelligent LLM Suite")
+    st.markdown("GenAI Application Platform")
+    
+    st.divider()
+    st.markdown("### Features")
+    st.markdown("""
+    - Chatbot  
+    - Document Q&A  
+    - Search-Based Chat  
+    - Prompt Engineering  
+    - LangChain  
+    """)
+    
+    st.divider()
+    st.caption("Powered by LLM APIs")
+
+
+st.title("🤖 Intelligent LLM Application Suite")
+st.caption("Interactive GenAI platform showcasing real-world LLM use cases")
+st.divider()
+
+
+st.set_page_config(
+    page_title="Intelligent LLM Suite",
+    layout="wide",
+    page_icon="🤖"
+)
+
 
 st.title("💬 Chatbot")
 st.caption("🚀 A Streamlit chatbot powered by OpenAI")
@@ -27,3 +55,9 @@ if prompt := st.chat_input():
     msg = response.choices[0].message.content
     st.session_state.messages.append({"role": "assistant", "content": msg})
     st.chat_message("assistant").write(msg)
+
+
+
+st.divider()
+st.markdown("### About")
+st.markdown("This platform demonstrates real-world usage of GenAI, vector search, prompting, and API-based language models.")

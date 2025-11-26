@@ -10,8 +10,14 @@ with st.sidebar:
         "OpenAI API Key", key="langchain_search_api_key_openai", type="password"
     )
     "[Get an OpenAI API key](https://platform.openai.com/account/api-keys)"
-    "[View the source code](https://github.com/streamlit/llm-examples/blob/main/pages/2_Chat_with_search.py)"
-    "[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/streamlit/llm-examples?quickstart=1)"
+
+
+st.set_page_config(
+    page_title="Intelligent LLM Suite",
+    layout="wide",
+    page_icon="🤖"
+)
+
 
 st.title("🔎 LangChain - Chat with search")
 

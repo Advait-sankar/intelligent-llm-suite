@@ -6,6 +6,13 @@ st.title("🦜🔗 Langchain - Blog Outline Generator App")
 
 openai_api_key = st.sidebar.text_input("OpenAI API Key", type="password")
 
+st.set_page_config(
+    page_title="Intelligent LLM Suite",
+    layout="wide",
+    page_icon="🤖"
+)
+
+
 
 def blog_outline(topic):
     # Instantiate LLM model
